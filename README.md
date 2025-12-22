@@ -1,7 +1,7 @@
 ## Hi there 👋
-Tech Stack:
-MSX Basic version 3.0 <img width="100" alt="image" src="https://github.com/user-attachments/assets/0c748aa7-9139-4c09-b174-edd8724c9922" />
-Disk Basic version 1.0 <img width="100" alt="image" src="https://github.com/user-attachments/assets/0c748aa7-9139-4c09-b174-edd8724c9922" />
+Tech Stack:<br>
+MSX Basic version 3.0 <img width="25" alt="image" src="https://github.com/user-attachments/assets/0c748aa7-9139-4c09-b174-edd8724c9922" /><br>
+Disk Basic version 1.0 <img width="25" alt="image" src="https://github.com/user-attachments/assets/0c748aa7-9139-4c09-b174-edd8724c9922" /><br>
 
 <!--
 **frstrtr/frstrtr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
