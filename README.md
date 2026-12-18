@@ -3,8 +3,10 @@ Tech Stack:<br>
 MSX Basic version 3.0 <img width="25" alt="image" src="https://github.com/user-attachments/assets/0c748aa7-9139-4c09-b174-edd8724c9922" /><br>
 Disk Basic version 1.0 <img width="25" alt="image" src="https://github.com/user-attachments/assets/0c748aa7-9139-4c09-b174-edd8724c9922" /><br>
 
-<details style="position: fixed; right: 0; top: 10px;">
-  <summary style="cursor: pointer;">π</summary>
+<div align="right">
+<details>
+<summary>π</summary>
+<div align="left">
 
   We work on [c2pool](https://github.com/frstrtr/c2pool), a peer-to-peer mining pool in C++, and [fv-harness](https://github.com/frstrtr/fv-harness), a checker for formal proofs.
 
@@ -20,7 +22,9 @@ Public nodes: [dash.voidbind.com](https://dash.voidbind.com), [ltc.voidbind.com]
 
 Key `99556F8DE6AD66057A1A10EC50AB1379285EFE76` ([public key](https://github.com/frstrtr/c2pool/blob/master/docs/keys/release-key-99556F8D.asc)) signs c2pool releases. To report a security issue, encrypt the report to it and send the .asc file to [@c2pool_dev_bot](https://t.me/c2pool_dev_bot). Please don't post details in public issues.
 
+</div>
 </details>
+</div>
 
 <!--
 **frstrtr/frstrtr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
