@@ -5,10 +5,8 @@ Disk Basic version 1.0 <img width="25" alt="image" src="https://github.com/user-
 
 <details>
   <summary style="text-align: right; cursor: pointer;">π</summary>
-  Your hidden content here.
-</details>
 
-I work on [c2pool](https://github.com/frstrtr/c2pool), a peer-to-peer mining pool in C++, and [fv-harness](https://github.com/frstrtr/fv-harness), a checker for formal proofs.
+  We work on [c2pool](https://github.com/frstrtr/c2pool), a peer-to-peer mining pool in C++, and [fv-harness](https://github.com/frstrtr/fv-harness), a checker for formal proofs.
 
 c2pool nodes share work over a share chain and pay miners directly in each block's coinbase. No one holds the funds.
 
