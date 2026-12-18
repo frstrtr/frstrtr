@@ -3,8 +3,8 @@ Tech Stack:<br>
 MSX Basic version 3.0 <img width="25" alt="image" src="https://github.com/user-attachments/assets/0c748aa7-9139-4c09-b174-edd8724c9922" /><br>
 Disk Basic version 1.0 <img width="25" alt="image" src="https://github.com/user-attachments/assets/0c748aa7-9139-4c09-b174-edd8724c9922" /><br>
 
-<details>
-  <summary style="text-align: right; cursor: pointer;">π</summary>
+<details style="position: fixed; right: 0; top: 10px;">
+  <summary style="cursor: pointer;">π</summary>
 
   We work on [c2pool](https://github.com/frstrtr/c2pool), a peer-to-peer mining pool in C++, and [fv-harness](https://github.com/frstrtr/fv-harness), a checker for formal proofs.
 
